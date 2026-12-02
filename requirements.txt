@@ -1,0 +1,10 @@
+streamlit
+sentence-transformers
+faiss-cpu
+langchain
+langchain-google-genai
+python-dotenv
+pypdf
+python-docx
+numpy
+pandas
